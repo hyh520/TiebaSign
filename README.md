@@ -13,7 +13,7 @@
 # 使用
 自动化执行任务: 百度贴吧每日签到
 
-定时任务计划运行时间: 每天北京时间 **00:21**（UTC 16:21，对应 cron 表达式 `21 16 * * *`）。可在 [工作流配置](.github/workflows/main.yml) 中修改。
+定时任务计划运行时间: 每天北京时间 **01:00**（UTC 17:00，对应 cron 表达式 `0 17 * * *`）。可在 [工作流配置](.github/workflows/main.yml) 中修改。
 
 运行环境: `ubuntu-latest`、Python **3.12**，依赖 `requests`；工作流使用 `actions/checkout@v7` 和 `actions/setup-python@v7`。
 
